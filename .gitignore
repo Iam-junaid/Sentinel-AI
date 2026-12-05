@@ -1,0 +1,39 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.ipynb_checkpoints/
+
+backend_backup/
+backend_backup_integration/
+
+# Python environments and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# macOS and notebooks
+.DS_Store
+.ipynb_checkpoints/
+
+# Backup folders
+backend_backup/
+backend_backup_integration/

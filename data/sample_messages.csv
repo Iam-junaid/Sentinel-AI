@@ -1,0 +1,18 @@
+
+message,label
+"Your bank account is blocked. Share your OTP immediately",scam
+"Congratulations you won a lottery. Pay a fee to claim your prize",scam
+"Your KYC has expired. Verify your account now",scam
+"Send money immediately to avoid account suspension",scam
+"Your electricity connection will be disconnected. Pay now",scam
+"You have been selected for a job. Pay registration fee",scam
+"Click this link to claim your free reward",scam
+"Your parcel is on hold. Pay delivery charges through this link",scam
+"Never share your banking password with anyone",safe
+"Your monthly bank statement is available in the application",safe
+"Thank you for shopping with us. Your order is confirmed",safe
+"Your appointment is scheduled for tomorrow",safe
+"Your electricity bill has been generated",safe
+"Hello, hope you are having a wonderful day",safe
+"Your payment was received successfully",safe
+"Your meeting starts at 10 AM tomorrow",safe
